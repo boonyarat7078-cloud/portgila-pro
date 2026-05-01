@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="th" class="light">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=no" />
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <title>พอร์ตกีฬา Pro</title>
+
+    <!-- 🌟 โหลดฟอนต์ใหม่: Noto Sans Thai (ภาษาไทยคมชัด) + Outfit (ตัวเลขสวย) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              ios: { green:'#34C759', red:'#FF3B30', blue:'#007AFF', orange:'#FF9500', yellow:'#FFCC00', purple:'#AF52DE', indigo:'#5E5CE6' }
+            },
+            // 🌟 ตั้งค่าให้แอปใช้ฟอนต์ใหม่
+            fontFamily: { 
+              thai: ['"Noto Sans Thai"', 'sans-serif'], 
+              num: ['Outfit', 'sans-serif'] 
+            }
+          }
+        }
+      }
+    </script>
+
+    <style>
+      /* บังคับให้ทั้งแอปใช้ฟอนต์ Noto Sans Thai เป็นค่าเริ่มต้น */
+      body {
+        font-family: 'Noto Sans Thai', sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      
+      /* ทำให้ Scrollbar หายไปเพื่อความเนียนแบบแอปมือถือ */
+      ::-webkit-scrollbar { display: none; }
+      * { scrollbar-width: none; }
+    </style>
+  </head>
+  <body>
+    <!-- นี่คือกล่องที่ React จะเอาแอปมาใส่ -->
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
